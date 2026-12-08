@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    display: block;
+    min-width: 320px;
+}
+
+#root {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+.tb-layout {
+    box-sizing: border-box;
+    min-height: 100vh;
+    background: #f0f3f8;
+    color: #172235;
+    font-family: Arial, sans-serif;
+}
+
+.tb-layout *, .tb-layout *::before, .tb-layout *::after {
+    box-sizing: border-box;
+}
+
+.tb-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tb-header {
+    background: #192b44;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.tb-header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 54px;
+    padding: 10px 20px;
+
+}
+
+.tb-logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    color: #54d9e8;
+    text-decoration: none;
+}
+
+.tb-nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.tb-nav-link {
+    display: flex;
+    align-items: center;
+    color: #edf5ff;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.tb-nav-link:hover, .tb-nav-active {
+    color: #54d9e8;
+}
+
+.tb-main {
+    padding: 10px 0 24px;
+}
+
+.tb-home {
+    padding: 10px 12px;
+    background: #f9f8ef;
+    
+}
+
+.tb-categories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.tb-category-card {
+    min-height: 175px;
+    padding: 17px;
+    background: #405671;
+    color: #f8fbff;
+    border-radius: 5px;
+}
+
+.tb-category-icon {
+    display: block;
+    color: #e6f4ff;
+}
+
+.tb-category-title {
+    margin: 10px 0 8px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #65e1ec;
+}
+
+.tb-category-description {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #f0f4fc;
+}
+
+@media (max-width: 1023px) {
+    .tb-categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 639px) {
+    .tb-header-inner {
+        padding: 10px 12px;
+    }
+
+    .tb-nav {
+        gap: 9px;
+    }
+
+    .tb-nav-link {
+        font-size: 11px;
+    }
+
+    .tb-categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tb-category-card {
+        min-height: 135px;
+    }
+}

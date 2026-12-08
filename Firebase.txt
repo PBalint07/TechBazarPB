@@ -1,0 +1,17 @@
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyC3cjAwD7fRduBdy-ubuJePu1hPZyK-jKs",
+  authDomain: "techbazarpb.firebaseapp.com",
+  projectId: "techbazarpb",
+  storageBucket: "techbazarpb.firebasestorage.app",
+  messagingSenderId: "421068375024",
+  appId: "1:421068375024:web:7590e5c4066b95667dd335"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
